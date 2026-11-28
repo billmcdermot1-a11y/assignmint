@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Sora', sans-serif;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(4, 120, 87, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(4, 120, 87, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.noise-glow {
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 0%,
+    rgba(16, 185, 129, 0.14),
+    transparent
+  );
+}
+
+.eink-screen {
+  filter: contrast(1.05);
+  background: #dfe5dc;
+}
